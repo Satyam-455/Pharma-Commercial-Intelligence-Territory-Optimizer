@@ -1,0 +1,5 @@
+data_year,brand_id,brand_name,generic_name,manufacturer,active_hcps,total_trx,total_30day_fills,gross_drug_cost,trx_market_share_pct,cost_market_share_pct,hcp_yoy_growth_pct,trx_yoy_growth_pct,fills_30day_yoy_growth_pct,cost_yoy_growth_pct
+2023,1,Mounjaro,Tirzepatide,Eli Lilly,44382,1521598.0,1792562.0,1965517131.54,19.17,18.72,,,,
+2023,2,Ozempic,Semaglutide,Novo Nordisk,131910,6416007.0,8962226.0,8535565766.47,80.83,81.28,,,,
+2024,1,Mounjaro,Tirzepatide,Eli Lilly,97208,4694896.0,5603815.7,5825295740.73,32.1,32.0,119.03,208.55,212.61,196.37
+2024,2,Ozempic,Semaglutide,Novo Nordisk,171191,9930484.0,13681288.1,12375986474.95,67.9,68.0,29.78,54.78,52.66,44.99
